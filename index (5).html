@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IB English A Paper 2: Pygmalion and Master Harold ... and the Boys</title>
+<meta name="description" content="Study site for IB English A Paper 2 comparing Shaw's Pygmalion and Fugard's Master Harold ... and the Boys.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Be+Vietnam+Pro:wght@400;600;700&family=Noto+Serif:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+--navy:#1B2A41;--navy2:#24385A;--gold:#E3A72F;--gold-d:#B7791F;
+--cream:#FBF6EA;--mint:#E3F3EF;--paper:#FFFDF8;--line:#E5DCC8;
+--ink:#1B2A41;--muted:#4D5B70;
+--blue:#2D5C8F;--teal:#1F7A74;--teal-l:#D4EFEA;--ochre:#B7791F;--plum:#7A3E6B;--terra:#B4532A;--terra-l:#F8E3D9;
+--hl-y:#FFE38A;--hl-g:#C8F0D2;--hl-p:#F9CFE0;--hl-b:#C5E4F7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:'Be Vietnam Pro',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.7;font-size:16px}
+h1,h2,h3,h4{font-family:'Baloo 2',system-ui,sans-serif;line-height:1.2;margin:.4em 0;color:var(--navy)}
+h2{font-size:2rem;margin:0 0 10px}
+h3{font-size:1.3rem}
+h4{font-size:1.05rem;margin:.9em 0 .25em;color:var(--navy2)}
+p{margin:.5em 0}
+a{color:var(--teal);font-weight:600}
+strong{color:var(--navy)}
+.ic{width:20px;height:20px;flex:0 0 20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;vertical-align:-4px}
+.wrap{max-width:1120px;margin:auto;padding:0 20px}
+section.sec{padding:64px 0;border-bottom:1px solid var(--line)}
+section.sec.alt{background:var(--cream)}
+.lead{font-size:1.05rem;max-width:860px;color:var(--muted)}
+.kicker{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:var(--gold);border-radius:999px;padding:5px 12px;margin-bottom:10px}
+.kicker .ic{width:15px;height:15px;flex-basis:15px;stroke-width:2.4}
+
+/* top navigation */
+nav.top{position:sticky;top:0;z-index:60;background:var(--navy);border-bottom:3px solid var(--gold)}
+nav.top .in{max-width:1120px;margin:auto;display:flex;gap:6px;overflow-x:auto;padding:9px 16px;white-space:nowrap;scrollbar-width:none}
+nav.top a{display:inline-flex;align-items:center;gap:6px;text-decoration:none;color:#F4EEDD;padding:6px 12px;border-radius:999px;font-size:14px;font-weight:600;background:rgba(255,255,255,.07)}
+nav.top a .ic{width:16px;height:16px;flex-basis:16px;stroke:var(--gold)}
+nav.top a:hover{background:var(--gold);color:var(--navy)}
+nav.top a:hover .ic{stroke:var(--navy)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:var(--navy);color:#fff;padding:80px 20px 64px;text-align:center;border-bottom:6px solid var(--gold)}
+.hero:before{content:"";position:absolute;inset:auto -10% -60% -10%;height:120%;background:radial-gradient(closest-side,rgba(31,122,116,.55),transparent);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{color:#fff;font-size:clamp(2rem,5vw,3.2rem);margin:14px 0 12px}
+.hero .kicker{background:var(--gold);color:var(--navy)}
+.hero .sub{font-size:1.1rem;max-width:760px;margin:auto;color:#E9E4D6}
+.hero .tag{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.1);border:1px solid rgba(227,167,47,.7);border-radius:999px;padding:4px 14px;margin:4px;font-size:14px;color:#FFF6DC}
+.hero .tag .ic{stroke:var(--gold);width:16px;height:16px;flex-basis:16px}
+.stats{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.stat{background:var(--navy2);border:1px solid rgba(227,167,47,.5);border-radius:18px;padding:12px 20px;min-width:160px;color:#F4EEDD}
+.stat b{display:block;font-family:'Baloo 2',sans-serif;font-size:2rem;line-height:1.05;color:var(--gold)}
+.stat .ic{stroke:var(--gold);width:18px;height:18px;flex-basis:18px;display:inline-block;margin-bottom:-3px}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin:16px 0}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(27,42,65,.06)}
+.card h3 .ic{stroke:var(--teal)}
+.note{background:#FFF4D6;border-left:6px solid var(--gold);border-radius:12px;padding:14px 18px;margin:16px 0}
+.warn{background:var(--terra-l);border-left:6px solid var(--terra);border-radius:12px;padding:14px 18px;margin:16px 0}
+.tip{background:var(--teal-l);border-left:6px solid var(--teal);border-radius:12px;padding:14px 18px;margin:16px 0}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:15px;margin:12px 0}
+th,td{padding:10px 13px;text-align:left;vertical-align:top}
+th{background:var(--navy);color:#FFF6DC;font-family:'Baloo 2',sans-serif;font-size:1rem}
+td{border-top:1px solid var(--line)}
+tr:nth-child(even) td{background:#FDFBF4}
+
+/* criteria */
+.crit{background:#fff;border-radius:18px;padding:20px;border:1px solid var(--line);border-top:8px solid var(--c);box-shadow:0 6px 18px rgba(27,42,65,.07)}
+.crit .lt{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.crit .badge{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:14px;background:var(--c);color:#fff;font-family:'Baloo 2',sans-serif;font-weight:700;font-size:1.3rem}
+.crit .ic.big{width:26px;height:26px;flex-basis:26px;stroke:var(--c)}
+.crit h3{color:var(--c)}
+.crit ul{padding-left:1.1em;margin:.4em 0}
+.crit li{margin:.3em 0}
+.ex{background:var(--cream);border-radius:10px;padding:9px 12px;font-size:15px;border-left:4px solid var(--c)}
+
+/* PETAL */
+.petal{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:14px 0}
+.petal div{background:#fff;border-radius:16px;padding:14px;border:2px solid var(--c);border-top-width:8px}
+.petal div .ic{stroke:var(--c);width:24px;height:24px;flex-basis:24px}
+.petal b{font-family:'Baloo 2',sans-serif;font-size:2.1rem;color:var(--c);display:block;line-height:1}
+.petal div:nth-child(1){--c:#24385A}.petal div:nth-child(2){--c:#2D5C8F}.petal div:nth-child(3){--c:#1F7A74}.petal div:nth-child(4){--c:#B7791F}.petal div:nth-child(5){--c:#B4532A}
+
+/* quotes */
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:14px 0}
+.fbtn{display:inline-flex;align-items:center;gap:5px;border:2px solid #B9C3D3;background:#fff;color:var(--navy);border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;font-weight:700;cursor:pointer;text-transform:capitalize}
+.fbtn .ic{width:16px;height:16px;flex-basis:16px;stroke:currentColor}
+.fbtn.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.fbtn.pyg{border-color:var(--teal);color:var(--teal)}
+.fbtn.pyg.on{background:var(--teal);color:#fff}
+.fbtn.mhb{border-color:var(--terra);color:var(--terra)}
+.fbtn.mhb.on{background:var(--terra);color:#fff}
+.fbtn .cn{display:inline-block;margin-left:4px;background:rgba(27,42,65,.08);border-radius:999px;padding:0 7px;font-size:12px}
+.fbtn.on .cn{background:rgba(255,255,255,.25)}
+#cq{flex:1 1 260px;min-width:220px;border:2px solid var(--line);border-radius:999px;padding:9px 16px;font:inherit;font-size:15px;background:#fff}
+.covtable td:nth-child(2){text-transform:capitalize;font-weight:600}
+.covtable td.ok{color:#14603B;font-weight:700;background:#E3F6EA}
+.covtable td:last-child{width:160px}
+.qgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px;margin-top:12px}
+.qc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px 18px 16px;border-top:8px solid var(--wc);box-shadow:0 6px 18px rgba(27,42,65,.07);display:flex;flex-direction:column;gap:8px}
+.qc.pyg{--wc:var(--teal)}
+.qc.mhb{--wc:var(--terra)}
+.qc .wk{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--wc)}
+.qc .wk .ic{width:16px;height:16px;flex-basis:16px;stroke:var(--wc)}
+.qc .qt{font-family:'Noto Serif',Georgia,serif;font-size:1.02rem;line-height:1.5;background:var(--cream);border-radius:12px;padding:10px 13px;margin:0;color:var(--navy)}
+.qc .qs{font-size:13.5px;color:var(--muted);margin:0;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:5px}
+.chip{font-size:12px;font-weight:700;border-radius:999px;padding:3px 10px;background:#EEF1F6;color:var(--navy);text-transform:capitalize}
+.chip.th{background:var(--mint);color:#0E4E4A;border:1px solid #9ED6CB}
+.qc.mhb .chip.th{background:var(--terra-l);color:#7A2E12;border-color:#E8B8A0}
+.chip.tc{background:#FFF1CC;color:#5A3D05;border:1px solid #F0D28A}
+.qc .qe{font-size:15px;margin:0}
+.qc .btn{align-self:flex-start;border:0;background:var(--wc);color:#fff;border-radius:999px;padding:6px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.qc .btn .ic{width:15px;height:15px;flex-basis:15px;stroke:#fff}
+.qc .btn:hover{filter:brightness(.92)}
+
+/* models and prompts */
+.prompt{background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;margin:24px 0;box-shadow:0 8px 22px rgba(27,42,65,.08)}
+.prompt .pq{font-family:'Baloo 2',sans-serif;font-size:1.2rem;color:var(--navy);background:#FFF1CC;border-radius:14px;padding:12px 16px;border-left:6px solid var(--gold)}
+.model{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--mc,var(--navy2));border-radius:16px;padding:18px 20px;margin:14px 0}
+.model .ml{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--mc,var(--navy2))}
+.model .ml .ic{width:16px;height:16px;flex-basis:16px;stroke:var(--mc,var(--navy2))}
+.model p{font-size:16px}
+.model .ann{font-size:13.5px;color:var(--muted);border-top:1px dashed var(--line);margin-top:8px;padding-top:8px}
+.cmp{background:#CDEFD9;border-radius:4px;padding:0 3px;color:#0E4A2A;font-weight:600}
+.ctr{background:#F9D5C6;border-radius:4px;padding:0 3px;color:#7A2E12;font-weight:600}
+.legend{display:flex;gap:10px;flex-wrap:wrap;margin:10px 0}
+
+/* practice */
+.q.card{padding:18px 20px;margin:14px 0}
+.q.card .qn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--teal);text-transform:uppercase;letter-spacing:.05em}
+.opts{display:grid;gap:9px;margin:10px 0}
+.opts button{text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;font:inherit;cursor:pointer;color:var(--ink)}
+.opts button:hover{border-color:var(--teal);background:var(--mint)}
+.opts button.ok{background:#DFF5E8;border-color:#14603B;color:#0E4A2A;font-weight:700}
+.opts button.bad{background:var(--terra-l);border-color:var(--terra);color:#7A2E12}
+.reveal{display:none;background:#FFF4D6;border-radius:10px;padding:10px 14px;margin-top:6px;font-size:15px;border-left:4px solid var(--gold)}
+details.ans{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:12px 16px;margin:12px 0}
+details.ans summary{cursor:pointer;font-family:'Baloo 2',sans-serif;font-weight:700;color:var(--navy);font-size:1.05rem}
+details.ans[open] summary{margin-bottom:8px}
+.qlist li{margin:.5em 0}
+
+/* highlight */
+mark.hl{border-radius:4px;padding:0 2px;color:inherit;cursor:pointer}
+mark.hy{background:var(--hl-y)}
+mark.hg{background:var(--hl-g)}
+mark.hp{background:var(--hl-p)}
+mark.hb{background:var(--hl-b)}
+.hltb{position:absolute;display:none;transform:translateX(-50%);background:var(--navy);color:#fff;border-radius:999px;padding:6px 8px;z-index:90;box-shadow:0 8px 22px rgba(0,0,0,.25);white-space:nowrap;font-size:13px;align-items:center;gap:6px;border:1px solid var(--gold)}
+.hltb.on{display:flex}
+.hltb button{border:2px solid #fff;border-radius:999px;width:26px;height:26px;cursor:pointer;padding:0}
+.hltb .hy{background:var(--hl-y)}.hltb .hg{background:var(--hl-g)}.hltb .hp{background:var(--hl-p)}.hltb .hb{background:var(--hl-b)}
+.hltb .hc{background:#fff;color:var(--navy);width:auto;padding:0 10px;font-weight:700}
+.hlhint{font-size:13px;color:var(--muted);margin:6px 0}
+
+footer{background:var(--navy);color:#E9E4D6;padding:36px 20px;text-align:center;font-size:14px;border-top:6px solid var(--gold)}
+footer b{color:var(--gold)}
+
+@media (max-width:640px){
+h2{font-size:1.6rem}
+section.sec{padding:46px 0}
+.qgrid{grid-template-columns:1fr}
+.prompt{padding:18px}
+}
+
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 0 2 2h12"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-quote" viewBox="0 0 24 24"><path d="M5 17c0-4 1-7 4-9l1 2c-2 1-3 3-3 5h3v5H5z"/><path d="M14 17c0-4 1-7 4-9l1 2c-2 1-3 3-3 5h3v5h-5z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><path d="M12 3 2 8l10 5 10-5-10-5z"/><path d="M2 13l10 5 10-5"/><path d="M2 17l10 5 10-5"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1-4.5A8 8 0 1 1 21 12z"/></symbol>
+  <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 9h10M7 13h6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l4 4L19 7"/></symbol>
+  <symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M14 6l4 4"/></symbol>
+  <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+  <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+  <symbol id="i-highlight" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16l7-9 3 3-7 9H7z"/><path d="M14 7l3 3"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></symbol>
+  <symbol id="i-question" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 1-1 1.7"/><path d="M12 17h.01"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-feather" viewBox="0 0 24 24"><path d="M20 4L9 15"/><path d="M14 4h6v6"/><path d="M5 19l4-4 3 3-4 4H5z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 3v18M5 7h14"/><path d="M5 7l-3 7a3 3 0 0 0 6 0L5 7z"/><path d="M19 7l-3 7a3 3 0 0 0 6 0l-3-7z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9z"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-bookmark" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></symbol>
+  <symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-6 2 2-6 6-2z"/></symbol>
+</svg>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-book"/></svg>IB English A: Language and Literature · Paper 2</span>
+    <h1>Comparing <em>Pygmalion</em> and <em>Master Harold ... and the Boys</em></h1>
+    <p class="sub">A study site for a student new to the course. It explains each assessment criterion, shows what strong answers look like, and gives quotations, PETAL plans and model body paragraphs for both works.</p>
+    <div>
+      <span class="tag"><svg class="ic"><use href="#i-user"/></svg>Bernard Shaw, <em>Pygmalion</em></span>
+      <span class="tag"><svg class="ic"><use href="#i-user"/></svg>Athol Fugard, <em>Master Harold ... and the Boys</em></span>
+      <span class="tag"><svg class="ic"><use href="#i-pen"/></svg>Comparative essay</span>
+    </div>
+    <div class="stats">
+      <div class="stat"><svg class="ic"><use href="#i-target"/></svg><b>4</b>criteria</div>
+      <div class="stat"><svg class="ic"><use href="#i-clock"/></svg><b>1 h 45</b>minutes</div>
+      <div class="stat"><svg class="ic"><use href="#i-star"/></svg><b>30</b>maximum marks</div>
+      <div class="stat"><svg class="ic"><use href="#i-quote"/></svg><b>49</b>quotations</div>
+    </div>
+  </div>
+</header>
+
+<nav class="top" aria-label="Site sections">
+  <div class="in">
+    <a href="#overview"><svg class="ic"><use href="#i-compass"/></svg>Overview</a>
+    <a href="#criteria"><svg class="ic"><use href="#i-target"/></svg>Criteria</a>
+    <a href="#petal"><svg class="ic"><use href="#i-layers"/></svg>PETAL</a>
+    <a href="#phrases"><svg class="ic"><use href="#i-chat"/></svg>Phrase bank</a>
+    <a href="#quotes"><svg class="ic"><use href="#i-quote"/></svg>Quotation bank</a>
+    <a href="#prompts"><svg class="ic"><use href="#i-pen"/></svg>Model paragraphs</a>
+    <a href="#practice"><svg class="ic"><use href="#i-check"/></svg>Practice</a>
+    <a href="#sources"><svg class="ic"><use href="#i-book"/></svg>Sources</a>
+  </div>
+</nav>
+
+<section class="sec hl-zone" data-zone="overview" id="overview">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-compass"/></svg>Start here</span>
+    <h2>Paper 2 at a glance</h2>
+    <p class="lead">Paper 2 asks you to write one comparative essay on two works you have studied. You are not writing two separate essays about two texts. Every body paragraph should compare or contrast the works, and every point should answer the question.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <h3><svg class="ic"><use href="#i-clock"/></svg> The exam</h3>
+        <ul>
+          <li>Duration: <strong>1 hour 45 minutes</strong>.</li>
+          <li>Task: a <strong>comparative essay</strong> on two literary works from the course.</li>
+          <li>Maximum mark: <strong>30</strong>, shared across four criteria.</li>
+          <li>Choose the pair of works you know best for each question.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3><svg class="ic"><use href="#i-star"/></svg> What examiners reward</h3>
+        <ul>
+          <li>A clear answer to the exact question, stated early.</li>
+          <li>Close analysis of <strong>how</strong> the writer creates meaning, not only what happens.</li>
+          <li>Real comparison and contrast in every body paragraph.</li>
+          <li>Accurate, well chosen quotations that you can explain.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note"><strong>Check before you rely on this:</strong> the total mark and time above come from school and tutoring sources. The weighting of each criterion is not listed on this site. Confirm it in the current IB subject guide.</div>
+
+    <h3>Why these two works?</h3>
+    <p>Shaw and Fugard both show characters whose lives are shaped by a rigid social order. Shaw uses class and speech. Fugard uses race, school and friendship under apartheid. Strong answers look for the points where these concerns meet, and for the points where the works clearly pull apart.</p>
+  </div>
+</section>
+
+<section class="sec alt hl-zone" data-zone="criteria" id="criteria">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-target"/></svg>The four criteria</span>
+    <h2>What each criterion asks for</h2>
+    <p class="lead">Each card explains what the examiner looks for, what top marks look like, a tip, and a short example. The examples are written for the two works on this site. They show the style, not a full answer.</p>
+
+    <div class="grid2" style="margin-top:20px">
+
+      <article class="crit" style="--c:#2D5C8F">
+        <div class="lt"><span class="badge">A</span><svg class="ic big"><use href="#i-book"/></svg></div>
+        <h3>Knowledge, understanding and interpretation</h3>
+        <p>This criterion asks how well you know both works and how clearly you answer the question.</p>
+        <h4>Reaching top marks</h4>
+        <ul>
+          <li>Write a thesis that takes a position on the question, and make it arguable.</li>
+          <li>Use accurate detail from both works, not general statements about the plot.</li>
+          <li>Show understanding of context: the setting, the period and what the writer criticises.</li>
+          <li>Keep your interpretation consistent from the first paragraph to the conclusion.</li>
+        </ul>
+        <h4>Tip</h4>
+        <p>Build your thesis around the key word in the question. If the question asks about power, explain what kind of power each text shows and how it is gained or lost.</p>
+        <h4>Example</h4>
+        <p class="ex">"Both texts show that speech can decide a person's social place, but Shaw treats language as a skill that can be learned, whereas Fugard shows that race limits what speech can achieve."</p>
+      </article>
+
+      <article class="crit" style="--c:#1F7A74">
+        <div class="lt"><span class="badge">B</span><svg class="ic big"><use href="#i-highlight"/></svg></div>
+        <h3>Analysis</h3>
+        <p>This criterion asks how the writers use techniques to create meaning, and how well you explain that effect.</p>
+        <h4>Reaching top marks</h4>
+        <ul>
+          <li>Choose two or three precise techniques for each point, not a long list.</li>
+          <li>Say what the technique does to the reader, and why it matters in this scene.</li>
+          <li>Analyse both works in the same paragraph so the comparison is built into the analysis.</li>
+          <li>Go beyond labels. "Antithesis" is only the start. Explain what the antithesis reveals.</li>
+        </ul>
+        <h4>Tip</h4>
+        <p>Use the "so what" test. After each quotation, ask what the audience is made to notice or feel, and why the writer wants that response.</p>
+        <h4>Example</h4>
+        <p class="ex">"Higgins calls Eliza a <em>creature</em>, which turns her into an object of study, while Hally's casual insults turn Sam into a figure to be mocked."</p>
+      </article>
+
+      <article class="crit" style="--c:#B7791F">
+        <div class="lt"><span class="badge">C</span><svg class="ic big"><use href="#i-layers"/></svg></div>
+        <h3>Organisation</h3>
+        <p>This criterion asks whether your essay is structured clearly and whether the comparison runs through it.</p>
+        <h4>Reaching top marks</h4>
+        <ul>
+          <li>Give each body paragraph one controlled point that answers the question.</li>
+          <li>Keep both works in one paragraph, so the essay compares rather than summarises.</li>
+          <li>Use clear links between paragraphs so that the argument develops.</li>
+          <li>End with a conclusion that answers the question in a deeper way than the introduction did.</li>
+        </ul>
+        <h4>Tip</h4>
+        <p>Choose either point by point or work by work, and stick to it. Point by point usually suits a comparative question better.</p>
+        <h4>Example</h4>
+        <p class="ex">"Shaw's answer is that speech can be taught, and the play tests that belief. Fugard's answer is more painful: the same lesson cannot protect a person from the rules of race."</p>
+      </article>
+
+      <article class="crit" style="--c:#7A3E6B">
+        <div class="lt"><span class="badge">D</span><svg class="ic big"><use href="#i-feather"/></svg></div>
+        <h3>Language</h3>
+        <p>This criterion asks for clear, precise and varied academic writing, with accurate use of literary terms.</p>
+        <h4>Reaching top marks</h4>
+        <ul>
+          <li>Use a formal academic register. Avoid slang and vague phrases such as "a lot of" or "really".</li>
+          <li>Vary sentence length. Use a short sentence for emphasis after a long analytical one.</li>
+          <li>Use terminology correctly, such as <em>dramatic irony</em>, <em>antithesis</em> or <em>motif</em>.</li>
+          <li>Proofread for spelling and punctuation, and check the titles and names of characters.</li>
+        </ul>
+        <h4>Tip</h4>
+        <p>Read each topic sentence aloud. If it sounds like a summary, rewrite it as a claim.</p>
+        <h4>Example</h4>
+        <p class="ex">"The contrast is not simply between two systems. It is between a lesson that can be learned and a prejudice that no classroom can undo."</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="sec hl-zone" data-zone="petal" id="petal">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-layers"/></svg>Paragraph structure</span>
+    <h2>PETAL: a plan for each body paragraph</h2>
+    <p class="lead">PETAL is a study tool that keeps each paragraph focused on the question and on the comparison. It is not an IB requirement, but it helps you check that every paragraph does the work an examiner is looking for.</p>
+
+    <div class="petal">
+      <div><svg class="ic"><use href="#i-flag"/></svg><b>P</b><strong>Point</strong><p>One clear claim that answers the question and compares or contrasts the works.</p></div>
+      <div><svg class="ic"><use href="#i-quote"/></svg><b>E</b><strong>Evidence</strong><p>A short quotation or precise reference from each work.</p></div>
+      <div><svg class="ic"><use href="#i-feather"/></svg><b>T</b><strong>Technique</strong><p>The writer's technique, named exactly, such as irony, imagery or stage direction.</p></div>
+      <div><svg class="ic"><use href="#i-bulb"/></svg><b>A</b><strong>Analysis</strong><p>What the technique does and why it matters to the question.</p></div>
+      <div><svg class="ic"><use href="#i-arrow"/></svg><b>L</b><strong>Link</strong><p>How this point connects to the thesis or to the next paragraph.</p></div>
+    </div>
+
+    <h3>Rules for using PETAL well</h3>
+    <ul>
+      <li>Put <strong>both works</strong> into the Evidence and Analysis steps. A paragraph about one text is only half a paragraph.</li>
+      <li>Keep quotations short, usually under two lines. Explain each quotation rather than letting it speak for itself.</li>
+      <li>The Analysis step should be the longest part. If your analysis is one sentence, the paragraph is probably too thin.</li>
+      <li>In the Link step, return to the question. Do not simply say "this shows the theme".</li>
+    </ul>
+
+    <div class="tip"><strong>Quick test:</strong> circle each comparison word in your paragraph (both, whereas, similarly, unlike). If you cannot find at least one in each body paragraph, the paragraph needs another look.</div>
+  </div>
+</section>
+
+<section class="sec alt hl-zone" data-zone="phrases" id="phrases">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-chat"/></svg>Language for comparison</span>
+    <h2>Phrase bank: compare and contrast</h2>
+    <p class="lead">These phrases help you show a link between two works. Use them to shape a sentence, but make sure the sentence still makes a real claim about the texts.</p>
+
+    <div class="grid2">
+      <div class="card">
+        <h3 style="color:#14603B"><svg class="ic" style="stroke:#14603B"><use href="#i-check"/></svg> Comparing</h3>
+        <ul>
+          <li><span class="cmp">Similarly, both texts suggest that...</span></li>
+          <li><span class="cmp">In the same way, Shaw and Fugard show...</span></li>
+          <li><span class="cmp">Like Higgins, Hally assumes that...</span></li>
+          <li><span class="cmp">Both writers use ... to reveal ...</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 style="color:#7A2E12"><svg class="ic" style="stroke:#7A2E12"><use href="#i-arrow"/></svg> Contrasting</h3>
+        <ul>
+          <li><span class="ctr">However, Fugard presents this differently...</span></li>
+          <li><span class="ctr">In contrast, the play suggests that...</span></li>
+          <li><span class="ctr">Whereas Shaw treats speech as learnable, Fugard...</span></li>
+          <li><span class="ctr">Unlike Eliza, Sam cannot...</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="note"><strong>Watch out:</strong> a phrase like "similarly" at the start of a paragraph is not enough. The sentence after it must name the shared idea and give evidence from both works.</div>
+  </div>
+</section>
+
+<section class="sec hl-zone" data-zone="quotes" id="quotes">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-cards"/></svg>Quotation bank</span>
+    <h2>Quotations with explanations and techniques</h2>
+    <p class="lead">Each card gives a short quotation, where it appears, the technique it uses, and an explanation you can adapt. Some quotations fit more than one theme and appear under each. Square brackets show where a capital letter has been changed. Check the wording against your own edition before using a quotation in an exam.</p>
+
+    <div class="filters">
+      <div id="workBtns"></div>
+      <input id="cq" type="search" placeholder="Search quotations, techniques or themes" aria-label="Search quotations">
+    </div>
+    <div class="filters" id="themeBtns"></div>
+    <p class="hlhint" id="qcount"></p>
+    <p class="hlhint"><svg class="ic" style="width:15px;height:15px;flex-basis:15px;stroke:#B7791F"><use href="#i-highlight"/></svg> Select any text on this page to highlight it with the colour bar. Click a highlight to remove it.</p>
+
+    <h3>Theme coverage</h3>
+    <p>Each theme needs at least ten quotations in its work. The tick shows when a theme reaches ten.</p>
+    <table class="covtable" id="covtable">
+      <thead><tr><th>Work</th><th>Theme</th><th>Quotations</th><th>Status</th></tr></thead>
+      <tbody></tbody>
+    </table>
+
+    <div class="qgrid" id="qgrid"></div>
+  </div>
+</section>
+
+<section class="sec hl-zone" data-zone="prompts" id="prompts">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-pen"/></svg>Model body paragraphs</span>
+    <h2>Practice prompts with PETAL outlines and model paragraphs</h2>
+    <p class="lead">Each prompt has a PETAL outline for two body paragraphs, then two model paragraphs. The models show how to mix comparison (<span class="cmp">green</span>) and contrast (<span class="ctr">rose</span>) inside each paragraph. Read them for the method, not to copy them. Your own wording and quotations will be stronger.</p>
+
+    <div class="note"><strong>About these prompts:</strong> these are practice prompts written to match the Paper 2 format. They are not taken from an official IB past paper, because none was found that uses these two works.</div>
+
+    <!-- PROMPT 1 -->
+    <article class="prompt">
+      <div class="pq">Prompt 1: Language can open doors in society, but it can also close them. Compare how Shaw and Fugard present the power of language to decide a person's place in society.</div>
+
+      <h4>PETAL outline: Body 1</h4>
+      <ul>
+        <li><strong>Point:</strong> Shaw presents speech as a visible mark of class, and Fugard presents it as a tool of a system that excludes.</li>
+        <li><strong>Evidence:</strong> Higgins on Eliza's speech (p. 18); Sam reading Hally's textbook aloud (p. 7).</li>
+        <li><strong>Technique:</strong> metaphor (the gutter); irony (the textbook claim).</li>
+        <li><strong>Analysis:</strong> Higgins treats speech as fixed, but Shaw shows it can be taught. Hally's textbook promises equality that the play denies.</li>
+        <li><strong>Link:</strong> both writers reveal the power of words, but who holds that power differs.</li>
+      </ul>
+
+      <div class="model" style="--mc:#0F766E">
+        <span class="ml">Model body paragraph 1</span>
+        <p><span class="cmp">Both writers show that language decides a person's place in society.</span> In Pygmalion, Higgins calls Eliza's speech "the English that will keep her in the gutter", a metaphor that turns an accent into a life sentence. Shaw's point is that class is written into the voice, so a person can be judged before she speaks a full sentence. <span class="ctr">However, Shaw also suggests that this sentence can be lifted, since Higgins believes three months of training can produce a duchess.</span> Fugard's concern is different. Sam reads aloud from Hally's school textbook that "Napoleon regarded all people as equal before the law" (p. 7). The irony is clear, because Sam lives under laws that deny him equality. <span class="ctr">Where Shaw treats speech as a skill that can be learned, Fugard shows that words of equality mean little when the system is built on race.</span></p>
+        <p class="ann">Annotation: the comparison is built into the first sentence. Each contrast is tied to a technique and a quotation, and the analysis explains what the irony reveals.</p>
+      </div>
+
+      <h4>PETAL outline: Body 2</h4>
+      <ul>
+        <li><strong>Point:</strong> both characters use language as a way to resist, but the results are very different.</li>
+        <li><strong>Evidence:</strong> Eliza's line "What you taught me. I'll teach phonetics." (p. 104); Sam's refusal "I'll never call you by anything else again" (p. 54).</li>
+        <li><strong>Technique:</strong> parallelism and short declarative sentences; direct refusal.</li>
+        <li><strong>Analysis:</strong> Eliza turns the skill into a career. Sam's refusal angers Hally and changes nothing outside the room.</li>
+        <li><strong>Link:</strong> language gives a limited amount of power in both plays, and its reach depends on the world around it.</li>
+      </ul>
+
+      <div class="model" style="--mc:#0F766E">
+        <span class="ml">Model body paragraph 2</span>
+        <p><span class="cmp">Both characters use words to claim a position they were not given.</span> At the end of Pygmalion, Eliza turns the lessons she received into a profession, declaring "What you taught me. I'll teach phonetics" (p. 104). Her short, firm sentence shows that the skill belongs to her now. <span class="ctr">In Master Harold ... and the Boys, Sam uses speech to refuse Hally's demand for a title, promising that he will never use it "again" (p. 54).</span> The refusal is brave, yet it leads to pain rather than a new life. <span class="ctr">Eliza's language opens a path for her, whereas Sam's language only makes a private point in a world that still holds him down.</span> Fugard's grim warning, that "there won't be a kite in the sky" (p. 58), suggests that personal dignity cannot undo the system alone. Shaw gives his heroine a future, while Fugard leaves the boys' future uncertain.</p>
+        <p class="ann">Annotation: the first sentence states the shared idea. The contrast sentences name the difference and explain the reason, and the final sentence gives a clear judgement.</p>
+      </div>
+    </article>
+
+    <!-- PROMPT 2 -->
+    <article class="prompt">
+      <div class="pq">Prompt 2: Teaching can be an act of care, and it can also be an act of control. Compare how the two writers present teaching and the relationship between teacher and pupil.</div>
+
+      <h4>PETAL outline: Body 1</h4>
+      <ul>
+        <li><strong>Point:</strong> both teachers demand excellence, but their care is shown in different ways.</li>
+        <li><strong>Evidence:</strong> Higgins's "Thank God it's over!" (p. 74); Hally's "I want a real genius." (p. 20).</li>
+        <li><strong>Technique:</strong> exclamation and dramatic irony; imperative and demand.</li>
+        <li><strong>Analysis:</strong> Higgins's relief shows that the lesson mattered to him as a test of his skill. Hally's demand is a way of pushing Sam, which is both control and encouragement.</li>
+        <li><strong>Link:</strong> the teacher's motive decides whether the teaching feels caring or controlling.</li>
+      </ul>
+
+      <div class="model" style="--mc:#0F766E">
+        <span class="ml">Model body paragraph 1</span>
+        <p><span class="cmp">Both teachers push their pupils hard, and both reveal something about their own needs.</span> When the lessons are over, Higgins cries out "Thank God it's over!" (p. 74), a line that suggests the experiment mattered more to him than the person he was teaching. Shaw uses this exclamation as dramatic irony, because the audience can see that Eliza's effort has been the real work. <span class="ctr">Hally's teaching, by contrast, is openly personal. When he tells Sam "I want a real genius" (p. 20), he is demanding more from a friend he trusts, and the demand carries a hope that Sam can rise above what the world expects of him.</span> Higgins's control is cool and self-interested, while Hally's is warm and anxious, although both can feel like pressure to the person being taught.</p>
+        <p class="ann">Annotation: the comparison and the contrast both use the teacher's motive as the key. The analysis explains the technique (irony, imperative) and what it reveals about each teacher.</p>
+      </div>
+
+      <h4>PETAL outline: Body 2</h4>
+      <ul>
+        <li><strong>Point:</strong> teaching has lasting effects, and the pupils show that these effects can be positive or painful.</li>
+        <li><strong>Evidence:</strong> Sam's "there was a hell of a lot of teaching going on" (p. 59); Eliza's "What you taught me" (p. 104).</li>
+        <li><strong>Technique:</strong> understatement and idiom; a teaching line that becomes a career.</li>
+        <li><strong>Analysis:</strong> Sam's idiom hides the depth of what he learned from Hally. Eliza's words show that a lesson can become independence, even when the teacher did not intend it.</li>
+        <li><strong>Link:</strong> the pupil's response shows whether the teaching was care or control.</li>
+      </ul>
+
+      <div class="model" style="--mc:#0F766E">
+        <span class="ml">Model body paragraph 2</span>
+        <p><span class="cmp">In both works, the pupil's words reveal the real value of what was taught.</span> Sam says, almost casually, that "there was a hell of a lot of teaching going on" (p. 59). The understatement hides the depth of what passed between him and Hally, and it shows that Sam sees the lessons as a form of love as well as instruction. Eliza's "What you taught me. I'll teach phonetics" (p. 104) has a sharper edge. <span class="ctr">Her line is a declaration of independence, whereas Sam's remark is a quiet acknowledgement of a bond that cannot be broken by the world outside.</span> <span class="ctr">Higgins never seems to ask what Eliza has learned, while Hally's lessons come from a boy he is trying to save from the same system that trapped him.</span> Both writers show that teaching changes the pupil, but Shaw lets the change become a new career, and Fugard lets it become a source of grief.</p>
+        <p class="ann">Annotation: the paragraph moves from Sam to Eliza and back to the final judgement. Each contrast sentence explains the difference rather than listing it.</p>
+      </div>
+    </article>
+
+<article class="prompt">
+  <div class="pq">Prompt 3: Dreams give people hope, but they can also hide the limits of real life. Compare how the two writers use dreams and ambition to show what people want from the world.</div>
+
+  <h4>PETAL outline: Body 1</h4>
+  <ul>
+    <li><strong>Point:</strong> both writers show a dream of a fairer world, and both show that the dream is hard to reach.</li>
+    <li><strong>Evidence:</strong> Sam's "like being in a dream about a world in which accidents don't happen" (p. 45); Eliza's "I'll go and be a teacher." (p. 104).</li>
+    <li><strong>Technique:</strong> simile and dream imagery; a plain declaration of ambition.</li>
+    <li><strong>Analysis:</strong> Sam's dream is a picture of a world without harm, which he admits is unreal. Eliza's ambition is small in words but large in effect, because it is a plan she can carry out.</li>
+    <li><strong>Link:</strong> dreams are tested by whether the world allows them to come true.</li>
+  </ul>
+
+  <div class="model" style="--mc:#1F7A74">
+    <span class="ml"><svg class="ic"><use href="#i-pen"/></svg>Model body paragraph 1</span>
+    <p><span class="cmp">Both writers present a dream as a way of imagining a better life.</span> In Master Harold ... and the Boys, Sam describes the finalists on the dance floor as "like being in a dream about a world in which accidents don't happen" (p. 45). The simile gives the dream a safe, gentle shape, and Sam knows that it is a dream rather than a plan. In Pygmalion, Eliza's ambition is more practical. She announces "I'll go and be a teacher" (p. 104), and the sentence is short and firm, because the goal is one she can actually reach. <span class="ctr">Sam's dream is a picture of harmony that he cannot bring into the world, whereas Eliza's ambition depends on a skill she has already gained.</span> Both writers suggest that dreams matter, but Shaw lets ambition turn into a career, while Fugard keeps the dream in the imagination.</p>
+    <p class="ann">Annotation: the first sentence names the shared idea. The contrast is explained by the difference in what each dream needs in order to come true.</p>
+  </div>
+
+  <h4>PETAL outline: Body 2</h4>
+  <ul>
+    <li><strong>Point:</strong> the endings show how far dreams can survive the real world, and the two writers answer differently.</li>
+    <li><strong>Evidence:</strong> Hally's "There's more to life than trotting around a dance floor" (p. 39); Sam's "there won't be a kite in the sky" (p. 58).</li>
+    <li><strong>Technique:</strong> contrast and metaphor (the dance floor); symbolism (the kite).</li>
+    <li><strong>Analysis:</strong> Hally wants a bigger life than dancing offers, and the kite stands for the human capacity to rise above one's limits. Sam's line shows that this rising is blocked, so the symbol turns into a loss.</li>
+    <li><strong>Link:</strong> the comparison shows that dreams are most powerful when they meet the limits of the world they are set in.</li>
+  </ul>
+
+  <div class="model" style="--mc:#1F7A74">
+    <span class="ml"><svg class="ic"><use href="#i-pen"/></svg>Model body paragraph 2</span>
+    <p><span class="cmp">Both writers use a physical symbol to hold a dream of freedom.</span> Hally insists that "there's more to life than trotting around a dance floor" (p. 39), which makes the dance floor a small symbol of a limited existence. The kite, which Sam makes for Hally, carries the same wish for a larger life. Later Sam warns that "there won't be a kite in the sky" (p. 58), and the image turns from hope into loss. <span class="ctr">Fugard therefore treats the dream as something that the political world can break, whereas Shaw's symbols, the flower girl's new voice and the lady's new role, point to a change that can be earned.</span> <span class="ctr">Shaw ends his play with an unsettled comedy, but in Fugard the kite is missing from the sky, which shows that the dream has not been realised.</span> In both cases the symbol makes the audience feel the cost of a dream that stays out of reach.</p>
+    <p class="ann">Annotation: the symbols are named as techniques and explained by what they show. The contrast sentences focus on the different endings, which is where the comparison becomes a judgement.</p>
+  </div>
+</article>
+  </div>
+</section>
+
+<section class="sec" id="practice">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-check"/></svg>Practise</span>
+    <h2>Practice: check the content, then write</h2>
+    <p class="lead">Before you write, you should know what happens in each work and who says what. The content check below covers the plots, characters and key moments. Answer the questions first, then read the explanation. The short answers test your understanding of the material, and the essay prompts at the end give you a timed task.</p>
+
+    <h3><svg class="ic"><use href="#i-question"/></svg> Part 1: Content check</h3>
+    <p>Choose one answer for each question. The explanation appears after you choose.</p>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 1</span>
+      <p><strong>Where is Higgins's house, the main setting of most scenes?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">A country house in Surrey</button>
+        <button type="button" data-ok="1">Wimpole Street, in London</button>
+        <button type="button" data-ok="0">A flower market in Paris</button>
+        <button type="button" data-ok="0">A tea room in Port Elizabeth</button>
+      </div>
+      <div class="reveal">Higgins's house is on Wimpole Street in London. Eliza's transformation takes place there, and it is where most of the arguments happen.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 2</span>
+      <p><strong>What wager do Higgins and Pickering make?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">That Eliza will marry Freddy within a year</button>
+        <button type="button" data-ok="1">That Higgins can pass Eliza off as a lady at an ambassador's garden party</button>
+        <button type="button" data-ok="0">That Higgins can write a dictionary of English dialects</button>
+        <button type="button" data-ok="0">That Pickering can learn to speak like a Cockney</button>
+      </div>
+      <div class="reveal">Pickering bets that Higgins cannot teach Eliza to speak well enough to pass as a wealthy lady at an ambassador's garden party. Higgins takes the bet, and the test is the party itself.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 3</span>
+      <p><strong>What does Eliza throw at Higgins after one of their arguments?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">A plate of food</button>
+        <button type="button" data-ok="0">A letter addressed to Pickering</button>
+        <button type="button" data-ok="1">Higgins's slippers</button>
+        <button type="button" data-ok="0">A bunch of flowers</button>
+      </div>
+      <div class="reveal">Eliza throws Higgins's slippers at him after he treats her badly. The act shows that she is no longer willing to accept his rudeness quietly.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 4</span>
+      <p><strong>How much money does Alfred Doolittle ask Higgins for early in the play?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">One pound</button>
+        <button type="button" data-ok="1">Five pounds</button>
+        <button type="button" data-ok="0">Fifty pounds</button>
+        <button type="button" data-ok="0">A shilling</button>
+      </div>
+      <div class="reveal">Doolittle asks Higgins for five pounds, and the request starts the play's discussion of money and morality. Higgins later says he paid Doolittle five pounds for Eliza.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 5</span>
+      <p><strong>Where does Alfred Doolittle's sudden wealth come from?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">A lottery prize</button>
+        <button type="button" data-ok="1">An American, Ezra D. Wannafeller, who left him money in his will</button>
+        <button type="button" data-ok="0">A business that he set up in Paris</button>
+        <button type="button" data-ok="0">A prize from the Eynsford Hills</button>
+      </div>
+      <div class="reveal">Wannafeller, an American, leaves Doolittle a large sum in his will. The windfall changes Doolittle's life, and he later complains about the middle class duties it brings.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Pygmalion · Question 6</span>
+      <p><strong>What career does Eliza choose at the end of the play?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Actress</button>
+        <button type="button" data-ok="0">Shop assistant</button>
+        <button type="button" data-ok="1">Teacher of phonetics</button>
+        <button type="button" data-ok="0">Duchess</button>
+      </div>
+      <div class="reveal">Eliza decides to teach phonetics, using the skill that Higgins gave her. The choice shows that she has turned a lesson imposed on her into her own independence.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 7</span>
+      <p><strong>Where and when is the play set?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Johannesburg, in the 1960s</button>
+        <button type="button" data-ok="1">St George's Park Tea Room, Port Elizabeth, in 1950</button>
+        <button type="button" data-ok="0">A school in Cape Town, in 1930</button>
+        <button type="button" data-ok="0">A dance hall in New Brighton, in 1975</button>
+      </div>
+      <div class="reveal">The play is set in the St George's Park Tea Room in Port Elizabeth in 1950. The setting places the story inside the apartheid system.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 8</span>
+      <p><strong>What jobs do Sam and Willie do in the tea room?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">They are the owners of the tea room</button>
+        <button type="button" data-ok="0">They are dance teachers hired for the competition</button>
+        <button type="button" data-ok="1">They are two Black waiters</button>
+        <button type="button" data-ok="0">They are customers who come to dance</button>
+      </div>
+      <div class="reveal">Sam and Willie are two Black waiters at the tea room. Their work places them under the authority of Hally, the white son of the family that owns the tea room.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 9</span>
+      <p><strong>Who is Willie's dance partner in the competition?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Eliza</button>
+        <button type="button" data-ok="0">Sam</button>
+        <button type="button" data-ok="1">Hilda, whom he beats for missing her steps</button>
+        <button type="button" data-ok="0">Hally's mother</button>
+      </div>
+      <div class="reveal">Willie practises with Hilda, his dance partner. He has beaten her for missing her steps, and she stops coming to practice. The episode shows how violence appears even in the dance world.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 10</span>
+      <p><strong>What does Hally's textbook say about Napoleon?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">That Napoleon was defeated in every battle</button>
+        <button type="button" data-ok="1">That Napoleon regarded all people as equal before the law</button>
+        <button type="button" data-ok="0">That Napoleon built the first school in Africa</button>
+        <button type="button" data-ok="0">That Napoleon was a dancer</button>
+      </div>
+      <div class="reveal">Sam reads this passage aloud from the textbook. The statement about equality clashes with the way Sam and Willie are treated, which makes it ironic.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 11</span>
+      <p><strong>What does the kite stand for?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">A wish to travel abroad</button>
+        <button type="button" data-ok="1">The human capacity to rise above one's limits, and freedom</button>
+        <button type="button" data-ok="0">A signal to the police</button>
+        <button type="button" data-ok="0">Hally's wealth</button>
+      </div>
+      <div class="reveal">Sam makes the kite for Hally. The kite represents rising above limits, which the apartheid world blocks for Sam and Willie.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Master Harold ... and the Boys · Question 12</span>
+      <p><strong>What title does Hally demand that Sam use for him?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Sir</button>
+        <button type="button" data-ok="0">Mr Hally</button>
+        <button type="button" data-ok="1">Master Harold</button>
+        <button type="button" data-ok="0">Young Master</button>
+      </div>
+      <div class="reveal">Hally asks Sam to call him "Master Harold, like Willie". The demand turns a friendship into a question of rank, and it is central to the power the white characters hold.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Both works · Question 13</span>
+      <p><strong>Which character says "Thank God it's over!"?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Eliza Doolittle</button>
+        <button type="button" data-ok="1">Henry Higgins</button>
+        <button type="button" data-ok="0">Sam</button>
+        <button type="button" data-ok="0">Hally</button>
+      </div>
+      <div class="reveal">Higgins says it after the garden party, when the test is over and the bet is won. Shaw uses the line to show that Higgins cares more about the result than about Eliza.</div>
+    </div>
+
+    <div class="card q"><span class="qn">Both works · Question 14</span>
+      <p><strong>Which speaker says "There's more to life than trotting around a dance floor"?</strong></p>
+      <div class="opts">
+        <button type="button" data-ok="0">Sam</button>
+        <button type="button" data-ok="0">Willie</button>
+        <button type="button" data-ok="1">Hally</button>
+        <button type="button" data-ok="0">Hilda</button>
+      </div>
+      <div class="reveal">Hally says this, and he is dismissing dancing as too small a life. His line shows that he wants a bigger future than the one his world expects of him.</div>
+    </div>
+
+    <h3><svg class="ic"><use href="#i-pen"/></svg> Part 2: Short answers</h3>
+    <p>Write your answer in full sentences, then open the model outline to compare. Each outline names the evidence to use, and you should write your own version.</p>
+
+    <details class="ans">
+      <summary>1. How does Higgins's bet make Eliza a project rather than a person?</summary>
+      <ul class="qlist">
+        <li>Idea: the wager turns Eliza into a test of Higgins's skill, so her progress matters to him for his own reasons.</li>
+        <li>Evidence: "I could pass that girl off as a duchess" (p. 18); "Thank God it's over!" (p. 74); "I paid him five pounds for her." (p. 90).</li>
+        <li>Technique: boast and irony in Higgins's speech; the blunt statement of purchase.</li>
+        <li>Link: Eliza's own voice, which says "Do my clothes belong to me or to Colonel Pickering?" (p. 79), exposes the ownership that the bet assumes.</li>
+      </ul>
+    </details>
+
+    <details class="ans">
+      <summary>2. Why does the kite matter in Master Harold ... and the Boys?</summary>
+      <ul class="qlist">
+        <li>Idea: the kite is a symbol of rising above limits, and its flight is the play's image of hope.</li>
+        <li>Evidence: Hally's "what the hell does a black man know about flying a kite?" (p. 29); "there won't be a kite in the sky" (p. 58).</li>
+        <li>Technique: symbolism and rhetorical question.</li>
+        <li>Link: the kite is first a shared joy, then a lost hope, so its meaning changes with the friendship.</li>
+      </ul>
+    </details>
+
+    <details class="ans">
+      <summary>3. Compare how Eliza and Sam answer the people who belittle them.</summary>
+      <ul class="qlist">
+        <li>Idea: both characters refuse to accept humiliation, but Eliza's response is more direct.</li>
+        <li>Evidence: Eliza's "I'd like to kill you, you selfish brute." (p. 76); Sam's "I'll never call you by anything else again" (p. 54).</li>
+        <li>Technique: direct speech and hyperbole for Eliza; a promise and refusal for Sam.</li>
+        <li>Contrast: Eliza's anger leads to independence, while Sam's refusal makes Hally angry and leaves Sam with no real power to change anything.</li>
+      </ul>
+    </details>
+
+    <details class="ans">
+      <summary>4. What does Doolittle's windfall show about money and happiness?</summary>
+      <ul class="qlist">
+        <li>Idea: money brings new duties and does not bring contentment.</li>
+        <li>Evidence: "Who asked him to make a gentleman of me? I was happy." (p. 89); "that's middle class morality" (p. 89).</li>
+        <li>Technique: rhetorical question and colloquial diction.</li>
+        <li>Link: Master Harold does not focus on inheritance, but Sam's life shows that money and status are shaped by race, which limits the freedom that money could bring.</li>
+      </ul>
+    </details>
+
+    <h3><svg class="ic"><use href="#i-scale"/></svg> Part 3: Timed essay practice</h3>
+    <p>These prompts are practice questions written to match the Paper 2 format. They are not taken from an official IB paper.</p>
+    <div class="card">
+      <ol class="qlist">
+        <li>To what extent do the two writers show that a person's identity is shaped by the people around them?</li>
+        <li>Compare how the two writers present the relationship between a privileged character and someone with less power.</li>
+        <li>Discuss how the two works present the idea of freedom, and whether it can be achieved in the worlds they depict.</li>
+      </ol>
+      <table>
+        <thead><tr><th>Time</th><th>Task</th></tr></thead>
+        <tbody>
+          <tr><td>0 to 10 minutes</td><td>Read the question twice. Write a thesis and the PETAL points for two body paragraphs.</td></tr>
+          <tr><td>10 to 70 minutes</td><td>Write the introduction, two or three body paragraphs and the conclusion.</td></tr>
+          <tr><td>70 to 95 minutes</td><td>Check each paragraph for comparison and contrast, and check the quotations.</td></tr>
+          <tr><td>95 to 105 minutes</td><td>Proofread the spelling, punctuation and the titles of the works.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="sources">
+  <div class="wrap">
+    <span class="kicker"><svg class="ic"><use href="#i-book"/></svg>Sources and checks</span>
+    <h2>Sources</h2>
+    <ul>
+      <li>Paper 2 format, 1 hour 45 minutes and a maximum mark of 30: <a href="https://learn.stleonards.vic.edu.au/ibeng/?p=1673" target="_blank" rel="noopener">St Leonards College, IB English Paper 2 assessment page</a>.</li>
+      <li>Criteria overview: <a href="https://www.revisiondojo.com/blog/understanding-the-ib-english-a-language-and-literature-paper-2-criteria-or-complete-breakdown" target="_blank" rel="noopener">Revision Dojo, IB English Paper 2 criteria</a>.</li>
+      <li>Criteria checklist: <a href="https://www.clastify.com/knowledge-hub/post/english-a-paper-2-criteria-and-checklist" target="_blank" rel="noopener">Clastify, English A Paper 2 criteria and checklist</a>.</li>
+      <li>Quotations, speakers and page numbers: the LitChart study guides for the two plays, which were checked for each quotation. Quotations are short extracts of fewer than fifteen words. All explanations, techniques, short answers and model paragraphs were written for this site.</li>
+    </ul>
+    <div class="warn"><strong>Before using this site in class:</strong> check the criterion names and weightings against the current IB subject guide, and check each quotation and page number against your own edition, since page numbers vary between editions.</div>
+  </div>
+</section>
+
+<footer>
+  <p><b>IB English A Paper 2: Pygmalion and Master Harold ... and the Boys</b></p>
+  <p>Study site for comparative essay practice. Quotations are short extracts with page references.</p>
+</footer>
+
+<script>
+/* Quotation bank: Pygmalion (Bernard Shaw). Each quotation is an extract of fewer than 15 words, checked against the play text quoted in the LitChart study guide. Page numbers follow that guide. Explanations are original. */
+window.QP = [
+{id:"P01",work:"pyg",text:"[T]he English that will keep her in the gutter",speaker:"Henry Higgins",loc:"p. 18",tech:["Metaphor","Imagery"],expl:"Higgins treats Eliza's accent as a permanent sign of her birth. The gutter image turns speech into a life sentence, so class looks fixed rather than earned.",themes:["class","language"]},
+{id:"P02",work:"pyg",text:"[I] could pass that girl off as a duchess",speaker:"Henry Higgins",loc:"p. 18",tech:["Hyperbole","Irony"],expl:"Higgins claims that speech alone can turn a flower girl into a duchess. The boast starts the wager with Pickering, and it shows that he sees Eliza as a project to win.",themes:["class","language","education","money","appearance"]},
+{id:"P03",work:"pyg",text:"A woman who utters such depressing and disgusting sounds",speaker:"Henry Higgins",loc:"p. 18",tech:["Hyperbole","Emotive language"],expl:"Higgins judges a whole person by her vowels. The harsh adjectives show how far his contempt for a lower-class accent goes.",themes:["class","language"]},
+{id:"P04",work:"pyg",text:"It's aw rawt: e's a genleman: look at his ba-oots.",speaker:"Bystander",loc:"p. 13",tech:["Dialect","Phonetic spelling"],expl:"The bystander reads Higgins's status from his boots and his speech. The spelling shows the dialect, and the reasoning shows that the crowd judges class by appearance.",themes:["class","language","appearance"]},
+{id:"P05",work:"pyg",text:"And how are all your people down at Selsey?",speaker:"Henry Higgins",loc:"p. 14",tech:["Irony","Dramatic irony"],expl:"Higgins's polite small talk is a display of skill. He uses it to show that he can place Eliza's origins from her speech, which leaves her feeling exposed.",themes:["class","language"]},
+{id:"P06",work:"pyg",text:"[T]hat's middle class morality",speaker:"Alfred Doolittle",loc:"p. 89",tech:["Colloquial diction","Irony"],expl:"Doolittle complains that his new wealth makes him support relatives who once refused to speak to him. He calls this duty middle class morality, a respectability he did not ask for.",themes:["class","money"]},
+{id:"P08",work:"pyg",text:"Women upset everything.",speaker:"Henry Higgins",loc:"p. 37",tech:["Generalisation","Blunt statement"],expl:"Higgins reduces all women to one kind of nuisance. The sweeping claim shows how he dismisses feelings, which Shaw uses to expose his limits.",themes:["gender"]},
+{id:"P09",work:"pyg",text:"I am a slave now, for all my fine clothes.",speaker:"Eliza Doolittle",loc:"Act 5",tech:["Metaphor","Paradox"],expl:"Eliza's new clothes look like freedom but mean dependence. The contrast between fine clothes and slavery shows that money and appearance do not give her control over her life.",themes:["gender","money","class","appearance"]},
+{id:"P10",work:"pyg",text:"Do my clothes belong to me or to Colonel Pickering?",speaker:"Eliza Doolittle",loc:"p. 79",tech:["Rhetorical question"],expl:"Eliza asks who owns her clothes, which is really a question about who owns her. The question exposes how the two men treat her as property.",themes:["money","gender","appearance"]},
+{id:"P11",work:"pyg",text:"Who asked him to make a gentleman of me? I was happy.",speaker:"Alfred Doolittle",loc:"p. 89",tech:["Rhetorical question","Pathos"],expl:"Doolittle regrets the money and status he has gained. The question shows that respectability has a cost, and that the rich can take away a poor man's happiness.",themes:["money","class","education","appearance"]},
+{id:"P12",work:"pyg",text:"He can't provide for her. He shan't provide for her.",speaker:"Henry Higgins",loc:"p. 90",tech:["Anaphora","Repetition"],expl:"Higgins repeats his refusal to let Doolittle provide for Eliza. The repetition sounds firm, yet his claim is about ownership, not care.",themes:["gender","money"]},
+{id:"P13",work:"pyg",text:"I'd like to kill you, you selfish brute.",speaker:"Eliza Doolittle",loc:"p. 76",tech:["Direct speech","Hyperbole"],expl:"Eliza's anger breaks through the politeness she has been trained to show. The violent wish shows how deeply Higgins's selfishness has hurt her.",themes:["gender","education"]},
+{id:"P14",work:"pyg",text:"That was the beginning of self-respect for me.",speaker:"Eliza Doolittle",loc:"p. 94",tech:["Metaphor","Reflection"],expl:"Eliza describes her first step towards self-respect as a beginning. The line shows that independence from both men, and her own earnings, shaped who she became.",themes:["gender","education","class","money"]},
+{id:"P15",work:"pyg",text:"[N]ot how she behaves, but how she's treated",speaker:"Eliza Doolittle",loc:"Act 5",tech:["Antithesis","Aphorism"],expl:"Eliza argues that class depends on how people are treated rather than on manners. The antithesis is the play's clearest statement against class as something people are born with.",themes:["class","education","appearance"]},
+{id:"P16",work:"pyg",text:"What you taught me. I'll teach phonetics.",speaker:"Eliza Doolittle",loc:"p. 104",tech:["Parallelism","Short sentences"],expl:"Eliza says she will use what Higgins taught her to become a teacher herself. The short, firm sentences show a new independence built on the skill he gave her.",themes:["education","money","gender","language"]},
+{id:"P17",work:"pyg",text:"Ah-ow-oo-ooh!",speaker:"Eliza Doolittle",loc:"Act 2",tech:["Onomatopoeia","Phonetic drill"],expl:"Eliza's vowel drill sounds like a cry of pain. The sound shows that speech training is painful and mechanical, rather than a natural skill she chooses.",themes:["language","education"]},
+{id:"P18",work:"pyg",text:"[S]ome habits lie too deep to be changed",speaker:"Henry Higgins",loc:"p. 55",tech:["Self-characterisation","Metaphor"],expl:"Higgins admits that he has fixed habits, but he refuses to change his view of young women. The line shows that his learning has not made him more open-minded.",themes:["gender","education"]},
+{id:"P21",work:"pyg",text:"It's all a matter of habit.",speaker:"Clara Eynsford-Hill",loc:"p. 62",tech:["Understatement","Irony"],expl:"Clara treats manners as a matter of habit, which sounds fair. Yet the play shows that these habits exclude people who did not learn them, so the claim is ironic.",themes:["class","appearance","language"]},
+{id:"P22",work:"pyg",text:"Thank God it's over!",speaker:"Henry Higgins",loc:"p. 74",tech:["Exclamation","Dramatic irony"],expl:"Higgins is relieved once the party is over, yet he wants the credit for its success. His relief shows that he cares more about the performance than about Eliza's experience.",themes:["education","appearance"]},
+{id:"P23",work:"pyg",text:"[S]tyle comes by nature to people in their position",speaker:"Colonel Pickering",loc:"p. 75",tech:["Generalisation","Satire"],expl:"Pickering mocks the upper class for believing that style is natural. The satire suggests that privilege blocks people from learning, which is an unexpected point from a gentleman.",themes:["class","education","language","appearance"]},
+{id:"P24",work:"pyg",text:"[T]he whole thing has been a bore",speaker:"Henry Higgins",loc:"p. 75",tech:["Understatement","Deflation"],expl:"Higgins calls the project a bore and admits that he only carried on because of his bet. The line shows how little he values the work he has done with Eliza.",themes:["education","money","language"]},
+{id:"P25",work:"pyg",text:"[S]he becomes jealous, exacting, suspicious, and a damned nuisance",speaker:"Henry Higgins",loc:"p. 37",tech:["Tricolon","Blunt diction"],expl:"Higgins lists the faults he expects from a woman who grows attached to him. The three adjectives and the final insult reveal his fear of emotional demands.",themes:["gender","appearance"]},
+{id:"P26",work:"pyg",text:"[S]ixty or seventy guineas from a millionaire",speaker:"Henry Higgins",loc:"p. 28",tech:["Comparison","Hyperbole"],expl:"Higgins works out how much a shilling is worth to Eliza, and then compares it with the wealth of a millionaire. The comparison shows the gap between the two classes.",themes:["money","class"]},
+{id:"P27",work:"pyg",text:"I paid him five pounds for her.",speaker:"Henry Higgins",loc:"p. 90",tech:["Blunt statement","Irony"],expl:"Higgins speaks of Eliza as something he has bought. The plain sentence reveals that he thinks money gives him ownership of her, which contradicts his claim that she belongs to no one.",themes:["gender","money"]}
+];
+
+/* Quotation bank: Master Harold ... and the Boys (Athol Fugard). Each quotation is an extract of fewer than 15 words. Speakers and page numbers were checked against the LitChart study guide where marked as checked in the notes; see the teacher message for the rest. Explanations are original. */
+window.QM = [
+{id:"M01",work:"mhb",text:"The secret is to make it look easy.",speaker:"Sam",loc:"p. 6",tech:["Imperative","Aphorism"],expl:"Sam tells Willie that good dancing should look effortless. The advice is about skill, and it also hints that everyone in the play is performing a version of themselves.",themes:["education","dreams"]},
+{id:"M02",work:"mhb",text:"Tried to be clever, as usual.",speaker:"Hally",loc:"p. 14",tech:["Sarcasm","Characterisation"],expl:"Hally dismisses Sam's attempt at wit with a sneer. The phrase shows how often Hally treats Sam's intelligence as a nuisance, even though Sam understands far more about the world.",themes:["education"]},
+{id:"M04",work:"mhb",text:"People can be real bastards.",speaker:"Hally",loc:"p. 15",tech:["Blunt statement","Tone"],expl:"Hally's bitter comment shows how he has learned to see people as cruel. The plain wording suits a young man who is angry at a world he cannot change.",themes:["racism"]},
+{id:"M05",work:"mhb",text:"I oscillate between hope and despair for this world",speaker:"Hally",loc:"p. 15",tech:["Figurative language","Juxtaposition"],expl:"Hally swings between hope and despair about the world. The formal verb shows that he thinks about history at a distance, while his feelings pull in two directions.",themes:["hope","dreams"]},
+{id:"M06",work:"mhb",text:"I'm all right on oppression.",speaker:"Sam",loc:"p. 7",tech:["Irony","Understatement"],expl:"Sam claims to understand oppression, which is ironic because he lives under it. He speaks with a dry humour about a system that others pretend to understand from a distance.",themes:["racism"]},
+{id:"M07",work:"mhb",text:"Napoleon regarded all people as equal before the law",speaker:"Sam (reading Hally's textbook)",loc:"p. 7",tech:["Irony","Quotation from a textbook"],expl:"Sam reads aloud a school textbook that says the law treats everyone equally. The reader hears the gap between this noble claim and the segregated world Sam and Willie live in.",themes:["racism","education","hope"]},
+{id:"M08",work:"mhb",text:"we freed your ancestors here in South Africa",speaker:"Hally",loc:"p. 20",tech:["Irony","Self-justification"],expl:"Hally presents white rule as a liberation, which is a false and proud claim. The line shows how history can be twisted to excuse domination.",themes:["racism","education"]},
+{id:"M11",work:"mhb",text:"what the hell does a black man know about flying a kite?",speaker:"Hally",loc:"p. 29",tech:["Rhetorical question","Colloquial diction"],expl:"Hally's question assumes that Sam cannot understand a simple joy. The kite stands for the freedom to rise, and the insult shows who the system allows to fly it.",themes:["racism","dreams","friendship"]},
+{id:"M12",work:"mhb",text:"I was a little scared of having to look after it by myself",speaker:"Hally",loc:"p. 30",tech:["Confession","Understatement"],expl:"Hally admits that he wanted Sam to stay because he felt alone. The admission reveals a softer side of Hally, and a hope that the friendship can last.",themes:["friendship","hope","dreams"]},
+{id:"M13",work:"mhb",text:"a cripple man and a little boy!",speaker:"Hally",loc:"p. 31",tech:["Exclamation","Contrast"],expl:"Hally describes himself and Sam as an odd pair who should not be flying a kite together. The exclamation shows how much he cares about what other people think of their friendship.",themes:["racism","dreams","friendship"]},
+{id:"M14",work:"mhb",text:"Don't try to be clever, Sam. It doesn't suit you.",speaker:"Hally",loc:"p. 35",tech:["Imperative","Criticism"],expl:"Hally tells Sam to stop showing off his intelligence. The rebuke shows that Hally is uneasy about being outshone, even by a friend he relies on.",themes:["education","friendship"]},
+{id:"M15",work:"mhb",text:"There's more to life than trotting around a dance floor",speaker:"Hally",loc:"p. 39",tech:["Contrast","Metaphor"],expl:"Hally argues that dancing is not enough, and that life needs ideas and purpose. The dance floor stands for a narrow life that he wants to move beyond.",themes:["dreams","education","hope"]},
+{id:"M16",work:"mhb",text:"like being in a dream about a world in which accidents don't happen",speaker:"Sam",loc:"p. 45",tech:["Simile","Dream imagery"],expl:"Sam describes the dancers in the final of the competition as if they were in a dream where nothing goes wrong. The image shows how much he wants safety and harmony, even though the real world is full of harm.",themes:["dreams","hope"]},
+{id:"M17",work:"mhb",text:"It's beautiful because that is what we want life to be like.",speaker:"Sam",loc:"p. 46",tech:["Explanation","Symbolism"],expl:"Sam explains why the dance is beautiful, because it shows the life people want. Its harmony carries a hope for a better society, which he then sets against the real world.",themes:["dreams","hope"]},
+{id:"M18",work:"mhb",text:"England is bumping into India, rich man bumps into poor man.",speaker:"Sam",loc:"p. 46",tech:["Metaphor","Parallelism"],expl:"Sam links the collisions of the dance floor to collisions between nations and between rich and poor. The parallel phrasing shows that colonial and class conflict follow one pattern.",themes:["racism"]},
+{id:"M20",work:"mhb",text:"He's a white man and that's good enough for you.",speaker:"Hally",loc:"p. 53",tech:["Irony","Blunt statement"],expl:"Hally says that Willie's respect for a white man is enough, which shows how the system teaches people to judge others by race. The bluntness makes the injustice clear.",themes:["racism","friendship"]},
+{id:"M21",work:"mhb",text:"Why don't you start calling me Master Harold, like Willie.",speaker:"Hally",loc:"p. 54",tech:["Rhetorical question","Irony"],expl:"Hally demands the title Master Harold as a sign of rank. The demand shows how race and power shape the friendship, and how Hally uses the language of the system against Sam.",themes:["racism","friendship"]},
+{id:"M22",work:"mhb",text:"there won't be a kite in the sky",speaker:"Sam",loc:"p. 58",tech:["Symbolism","Metaphor"],expl:"Sam warns that Hally will be left alone if he keeps to his position of privilege. The kite stands for the freedom and hope that such a position shuts out.",themes:["racism","dreams","hope"]},
+{id:"M23",work:"mhb",text:"I don't know anything anymore.",speaker:"Hally",loc:"p. 59",tech:["Repetition","Confession"],expl:"Hally admits that his certainties have collapsed. The plain sentence reveals his despair and his loss of faith in the lessons he was taught.",themes:["hope","friendship"]},
+{id:"M24",work:"mhb",text:"there was a hell of a lot of teaching going on",speaker:"Sam",loc:"p. 59",tech:["Understatement","Idiom"],expl:"Sam says that a great deal of teaching went on between them. The casual idiom hides how deep the lessons have been, and it gives Sam hope that Hally can still learn.",themes:["education","hope"]},
+{id:"M27",work:"mhb",text:"I want a real genius.",speaker:"Hally",loc:"p. 20",tech:["Direct speech","Praise"],expl:"Hally asks Sam for a real effort instead of a casual answer. The demand shows that Hally wants respect for his teaching, even when he treats Sam as a pupil.",themes:["education","friendship"]},
+{id:"M28",work:"mhb",text:"I got another rowing for hanging around the servants' quarters.",speaker:"Hally",loc:"p. 25",tech:["Reported detail","Colloquial diction"],expl:"Hally describes a scolding he received for spending time with the servants. The incident shows how segregation was enforced inside the house, and how it affected even a white boy.",themes:["racism","education"]},
+{id:"M29",work:"mhb",text:"I'll never call you by anything else again",speaker:"Sam",loc:"p. 54",tech:["Promise","Refusal"],expl:"Sam refuses to use the title Hally demands, and promises he will never use any other name for him again. The refusal is a rejection of the rank that race gives Hally.",themes:["friendship","racism"]},
+{id:"M30",work:"mhb",text:"Don't get sentimental, Sam",speaker:"Hally",loc:"p. 20",tech:["Imperative","Characterisation"],expl:"Hally tells Sam not to be emotional about their lessons. The order shows that Hally struggles to show warmth, even while he cares about Sam.",themes:["friendship","education"]},
+{id:"M32",work:"mhb",text:"I try hard because it is hard.",speaker:"Willie",loc:"p. 6",tech:["Parallelism","Plain statement"],expl:"Willie explains that he works hard because dancing is difficult. The plain reason shows persistence, and a belief that effort can still lead to progress.",themes:["education","dreams","hope"]}
+];
+
+/* Site behaviour: quotation bank filters, coverage table, copy buttons, highlight tool, practice quiz. */
+(function () {
+  var QUOTES = (window.QP || []).concat(window.QM || []);
+  window.QUOTES = QUOTES;
+  var WORK_LABEL = { pyg: 'Pygmalion', mhb: 'Master Harold ... and the Boys' };
+  var state = { work: 'all', theme: 'all', q: '' };
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+
+  function uniqThemes(list) {
+    var out = [];
+    list.forEach(function (q) {
+      q.themes.forEach(function (t) { if (out.indexOf(t) < 0) out.push(t); });
+    });
+    return out;
+  }
+
+  function card(q) {
+    var tech = q.tech.map(function (t) { return '<span class="chip tc">' + esc(t) + '</span>'; }).join('');
+    var th = q.themes.map(function (t) { return '<span class="chip th">' + esc(t) + '</span>'; }).join('');
+    return '<article class="qc ' + q.work + '" data-id="' + q.id + '">' +
+      '<span class="wk"><svg class="ic"><use href="#i-bookmark"/></svg>' + WORK_LABEL[q.work] + ' · ' + esc(q.loc) + '</span>' +
+      '<p class="qt">"' + esc(q.text) + '"</p>' +
+      '<p class="qs">' + esc(q.speaker) + '</p>' +
+      '<div class="chips">' + tech + '</div>' +
+      '<div class="chips">' + th + '</div>' +
+      '<p class="qe"><strong>Explanation:</strong> ' + esc(q.expl) + '</p>' +
+      '<button class="btn copy" type="button"><svg class="ic"><use href="#i-copy"/></svg><span>Copy quote</span></button></article>';
+  }
+
+  function matches(q) {
+    if (state.work !== 'all' && q.work !== state.work) return false;
+    if (state.theme !== 'all' && q.themes.indexOf(state.theme) < 0) return false;
+    if (state.q) {
+      var hay = (q.text + ' ' + q.speaker + ' ' + q.loc + ' ' + q.expl + ' ' + q.tech.join(' ') + ' ' + q.themes.join(' ')).toLowerCase();
+      if (hay.indexOf(state.q.toLowerCase()) < 0) return false;
+    }
+    return true;
+  }
+
+  function setActive() {
+    document.querySelectorAll('#workBtns .fbtn').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-work') === state.work);
+    });
+    document.querySelectorAll('#themeBtns .fbtn').forEach(function (b) {
+      b.classList.toggle('on', b.getAttribute('data-theme') === state.theme);
+    });
+  }
+
+  function render() {
+    var list = QUOTES.filter(matches);
+    var grid = document.getElementById('qgrid');
+    if (grid) grid.innerHTML = list.map(card).join('') || '<p>No quotations match these filters. Reset the filters to see all of them.</p>';
+    var cnt = document.getElementById('qcount');
+    if (cnt) cnt.textContent = list.length + ' of ' + QUOTES.length + ' quotations shown';
+    setActive();
+    restore(document.querySelector('[data-zone="quotes"]'));
+  }
+
+  function buildFilters() {
+    var wb = document.getElementById('workBtns');
+    if (wb) {
+      wb.innerHTML = '<button class="fbtn" data-work="all" type="button">All works</button>' +
+        '<button class="fbtn pyg" data-work="pyg" type="button">Pygmalion</button>' +
+        '<button class="fbtn mhb" data-work="mhb" type="button">Master Harold</button>';
+    }
+    var tb = document.getElementById('themeBtns');
+    if (tb) {
+      var html = '<button class="fbtn" data-theme="all" type="button">All themes</button>';
+      uniqThemes(QUOTES).forEach(function (t) {
+        var n = QUOTES.filter(function (q) { return q.themes.indexOf(t) >= 0; }).length;
+        html += '<button class="fbtn" data-theme="' + t + '" type="button">' + t + '<span class="cn">' + n + '</span></button>';
+      });
+      tb.innerHTML = html;
+    }
+  }
+
+  function buildCoverage() {
+    var tbody = document.querySelector('#covtable tbody');
+    if (!tbody) return;
+    var rows = [];
+    ['pyg', 'mhb'].forEach(function (w) {
+      var sub = QUOTES.filter(function (q) { return q.work === w; });
+      uniqThemes(sub).forEach(function (t) {
+        var n = sub.filter(function (q) { return q.themes.indexOf(t) >= 0; }).length;
+        rows.push('<tr><td>' + WORK_LABEL[w] + '</td><td>' + t + '</td><td>' + n + '</td><td class="' +
+          (n >= 10 ? 'ok' : '') + '">' + (n >= 10 ? '&#10003; 10 or more' : 'Below 10') + '</td></tr>');
+      });
+    });
+    tbody.innerHTML = rows.join('');
+  }
+
+  /* Highlight tool */
+  var tip = document.createElement('div');
+  tip.className = 'hltb';
+  tip.innerHTML = '<button class="hy" data-c="hy" type="button" aria-label="Yellow"></button>' +
+    '<button class="hg" data-c="hg" type="button" aria-label="Green"></button>' +
+    '<button class="hp" data-c="hp" type="button" aria-label="Pink"></button>' +
+    '<button class="hb" data-c="hb" type="button" aria-label="Blue"></button>' +
+    '<button class="hc" data-c="clear" type="button">Clear</button>';
+  var curRange = null, curZone = null;
+
+  function zoneOf(node) {
+    var el = node.nodeType === 1 ? node : node.parentNode;
+    return el && el.closest ? el.closest('.hl-zone') : null;
+  }
+
+  function wrap(range, cls) {
+    var mark = document.createElement('mark');
+    mark.className = 'hl ' + cls;
+    try {
+      range.surroundContents(mark);
+    } catch (err) {
+      var frag = range.extractContents();
+      mark.appendChild(frag);
+      range.insertNode(mark);
+    }
+  }
+
+  function unwrap(m) {
+    var p = m.parentNode;
+    if (!p) return;
+    while (m.firstChild) p.insertBefore(m.firstChild, m);
+    p.removeChild(m);
+    p.normalize();
+  }
+
+  function save(zone) {
+    if (!zone || !zone.getAttribute('data-zone')) return;
+    var items = [];
+    zone.querySelectorAll('mark.hl').forEach(function (m) {
+      var c = m.className.replace('hl', '').trim();
+      items.push({ t: m.textContent, c: c });
+    });
+    try { localStorage.setItem('ib2-hl-' + zone.getAttribute('data-zone'), JSON.stringify(items)); } catch (e) {}
+  }
+
+  function restore(zone) {
+    if (!zone) return;
+    var raw = null;
+    try { raw = localStorage.getItem('ib2-hl-' + zone.getAttribute('data-zone')); } catch (e) {}
+    if (!raw) return;
+    var items = [];
+    try { items = JSON.parse(raw); } catch (e) { return; }
+    items.forEach(function (it) {
+      if (!it.t) return;
+      var walker = document.createTreeWalker(zone, NodeFilter.SHOW_TEXT, null, false);
+      var n;
+      while ((n = walker.nextNode())) {
+        if (n.parentNode.closest && n.parentNode.closest('mark.hl')) continue;
+        var idx = n.nodeValue.indexOf(it.t);
+        if (idx >= 0) {
+          var r = document.createRange();
+          r.setStart(n, idx);
+          r.setEnd(n, idx + it.t.length);
+          wrap(r, it.c);
+          break;
+        }
+      }
+    });
+  }
+
+  document.addEventListener('mouseup', function (e) {
+    if (tip.contains(e.target)) return;
+    setTimeout(function () {
+      var sel = window.getSelection();
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) { tip.classList.remove('on'); return; }
+      var r = sel.getRangeAt(0);
+      var zone = zoneOf(r.commonAncestorContainer);
+      if (!zone) { tip.classList.remove('on'); return; }
+      curRange = r.cloneRange();
+      curZone = zone;
+      var rect = r.getBoundingClientRect();
+      tip.style.left = (rect.left + rect.width / 2 + window.scrollX) + 'px';
+      tip.style.top = (rect.top + window.scrollY - 50) + 'px';
+      tip.classList.add('on');
+    }, 10);
+  });
+
+  tip.addEventListener('click', function (e) {
+    var b = e.target.closest('button');
+    if (!b || !curRange || !curZone) return;
+    var c = b.getAttribute('data-c');
+    if (c === 'clear') {
+      curZone.querySelectorAll('mark.hl').forEach(function (m) {
+        if (curRange.intersectsNode(m)) unwrap(m);
+      });
+    } else {
+      wrap(curRange, c);
+    }
+    save(curZone);
+    tip.classList.remove('on');
+    window.getSelection().removeAllRanges();
+    curRange = null;
+  });
+  document.body.appendChild(tip);
+
+  /* Quiz and copy buttons, and removing a highlight by clicking it */
+  document.addEventListener('click', function (e) {
+    var t = e.target;
+
+    var mk = t.closest && t.closest('mark.hl');
+    if (mk && window.getSelection().isCollapsed) {
+      var z = zoneOf(mk);
+      unwrap(mk);
+      save(z);
+      return;
+    }
+
+    var opt = t.closest && t.closest('.opts button');
+    if (opt) {
+      var parent = opt.parentNode;
+      if (parent.getAttribute('data-done')) return;
+      parent.setAttribute('data-done', '1');
+      var ok = opt.getAttribute('data-ok') === '1';
+      opt.classList.add(ok ? 'ok' : 'bad');
+      if (!ok) {
+        var right = parent.querySelector('button[data-ok="1"]');
+        if (right) right.classList.add('ok');
+      }
+      parent.querySelectorAll('button').forEach(function (b) { b.disabled = true; });
+      var rv = parent.parentNode.querySelector('.reveal');
+      if (rv) rv.style.display = 'block';
+      return;
+    }
+
+    var cp = t.closest && t.closest('.copy');
+    if (cp) {
+      var card = cp.closest('.qc');
+      var txt = card.querySelector('.qt').textContent + ' ' + card.querySelector('.qs').textContent;
+      if (navigator.clipboard) {
+        navigator.clipboard.writeText(txt).then(function () {
+          var lab = cp.querySelector('span');
+          if (lab) lab.textContent = 'Copied';
+          setTimeout(function () { if (lab) lab.textContent = 'Copy quote'; }, 1400);
+        }, function () {});
+      }
+    }
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    buildFilters();
+    buildCoverage();
+
+    var wb = document.getElementById('workBtns');
+    if (wb) wb.addEventListener('click', function (e) {
+      var b = e.target.closest('.fbtn');
+      if (!b) return;
+      state.work = b.getAttribute('data-work');
+      render();
+    });
+    var tb = document.getElementById('themeBtns');
+    if (tb) tb.addEventListener('click', function (e) {
+      var b = e.target.closest('.fbtn');
+      if (!b) return;
+      state.theme = b.getAttribute('data-theme');
+      render();
+    });
+    var cq = document.getElementById('cq');
+    if (cq) cq.addEventListener('input', function () {
+      state.q = cq.value.trim();
+      render();
+    });
+
+    render();
+    document.querySelectorAll('.hl-zone').forEach(function (z) {
+      if (z.getAttribute('data-zone') !== 'quotes') restore(z);
+    });
+  });
+})();
+</script>
+</body>
+</html>
